@@ -1,4 +1,4 @@
 # Obsah
 
 * [Instalace](Instalace)
-* Pwgen
+* [Konfigurace souboru .pwgen](Pwgen)
